@@ -1,16 +1,62 @@
-# React + Vite
+<div align="center">
+  <h1>🍛 Assal Chaav Restaurant App</h1>
+  <p><i>Taste the Soul of Maharashtra.</i></p>
+</div>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the **Assal Chaav** web application! This is a highly premium, modern, and fully functioning React web app designed for an authentic Maharashtrian restaurant. 
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+Experience the site live here: [Assal Chaav Live App](https://sahilsmg7.github.io/assal-chaav/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🎨 Premium UI/UX Design
+Built with a custom "frosted glassmorphism" floating navbar, dynamic hero sections, and custom typography to give a highly modern, professional feel.
 
-## Expanding the ESLint configuration
+### 🥘 Authentic Maharashtrian Menu
+Features highly accurate, beautiful images of regional classics like *Zanzanit Misal Pav*, *Mumbai Vada Pav*, and *Authentic Puran Poli*.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 📍 Multi-Branch Interactive Locations
+A seamlessly integrated tab system that lets users dynamically switch branch details (Mumbai, Pune, Nagpur) directly from the contact page.
+
+### 🛒 Complete E-Commerce Cart
+An interactive, sliding side-cart that dynamically tracks items, allowing quantity adjustments and subtotal tracking in real-time.
+
+### 💳 Fully Functional Checkout & Billing
+A dedicated billing flow that calculates order totals and automatically applies **18% GST**. 
+
+### 🎟️ Promo Code Logic Built-in
+Includes complex coupon logic to simulate real-world e-commerce promotions:
+- **`First50`** ➡️ 50% discount on the total bill
+- **`First10`** ➡️ 10% discount on the total bill
+- **`Luckywinner`** ➡️ Generates a randomized discount from 1% to 50%
+
+---
+
+## 🛠️ Tech Stack & Setup
+
+- ⚛️ **React.js** (Functional Components, Hooks)
+- ⚡ **Vite** (Next-generation frontend tooling)
+- 🎨 **Vanilla CSS** (No external style frameworks—100% bespoke, ultra-modern styling)
+- 🖥️ **Lucide-React** (For beautiful vector icons)
+
+### 💻 Running Locally
+
+If you'd like to check out the code locally, you can run this repository in a flash!
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/sahilsmg7/assal-chaav.git
+   ```
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+Enjoy exploring the code and the authentic flavors of Maharashtra! 🍽️🌶️
